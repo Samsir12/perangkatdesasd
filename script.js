@@ -90,7 +90,7 @@ const perangkatData = [
 const rwData = [{
     dusun: 'Dusun Tinjumoyo',
     kadus: 'SUGIANTO',
-    rwList: ['RW 01', 'RW 02', 'RW 03', 'RW 04'],
+    rwList: ['RW 01', 'RW 02', 'RW 03', 'RW 04', 'RW 05', 'RW 06'],
     alamat: 'Dusun Tinjumoyo, Desa Sidomulyo, Kec. Batu, Kota Batu, Jawa Timur 65314',
     lat: -7.8785,
     lng: 112.5250,
@@ -98,7 +98,7 @@ const rwData = [{
 }, {
     dusun: 'Dusun Tonggolari',
     kadus: 'DWI PRASETYO',
-    rwList: ['RW 05', 'RW 06', 'RW 07', 'RW 08'],
+    rwList: ['RW 07', 'RW 08', 'RW 09'],
     alamat: 'Dusun Tonggolari, Desa Sidomulyo, Kec. Batu, Kota Batu, Jawa Timur 65314',
     lat: -7.8780,
     lng: 112.5240,
@@ -106,7 +106,7 @@ const rwData = [{
 }, {
     dusun: 'Dusun Sukorembug',
     kadus: 'USMAN IMRON',
-    rwList: ['RW 09', 'RW 10', 'RW 11', 'RW 12'],
+    rwList: [ 'RW 10', 'RW 11', 'RW 12'],
     alamat: 'Dusun Sukorembug, Desa Sidomulyo, Kec. Batu, Kota Batu, Jawa Timur 65314',
     lat: -7.8770,
     lng: 112.5245,
