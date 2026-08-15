@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perangkat Desa Sidomulyo</title>
+
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="brand">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23e2e8f0'/%3E%3Ctext x='20' y='26' text-anchor='middle' font-size='20' font-family='Inter' font-weight='800' fill='%232563eb'%3ES%3C/text%3E%3C/svg%3E"
+            alt="Logo" />
+            <div class="text">
+                <h1>Desa Sidomulyo</h1>
+                <small>Kec. Batu · Kota Batu</small>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#perangkat">Perangkat</a>
+            <a href="#rw-section">RW</a>
+            <a href="#map-section" class="btn-map"><i class="fas fa-map-marker-alt"></i> Peta</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <h1>Perangkat Desa Sidomulyo</h1>
+        <p>Struktur pemerintahan desa yang melayani masyarakat</p>
+        <span class="badge"><i class="fas fa-users"></i> 10 Perangkat Desa</span>
+    </section>
+
+    <!-- ===== STATISTIK ===== -->
+    <div class="stats">
+        <div class="stat-item">
+            <div class="number">1</div>
+            <div class="label">Kepala Desa</div>
+        </div>
+        <div class="stat-item">
+            <div class="number">1</div>
+            <div class="label">Sekretaris Desa</div>
+        </div>
+        <div class="stat-item">
+            <div class="number">5</div>
+            <div class="label">Kasi / Kaur</div>
+        </div>
+        <div class="stat-item">
+            <div class="number">3</div>
+            <div class="label">Kepala Dusun</div>
+        </div>
+    </div>
+
+    <!-- ===== DAFTAR PERANGKAT DESA ===== -->
+    <div class="container" id="perangkat">
+        <div class="section-title">
+            <h2>Daftar Perangkat Desa</h2>
+            <p>Berikut adalah perangkat desa yang bertugas di Desa Sidomulyo</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="perangkat-grid">
+            
+            <!-- ============================================ -->
+            <!-- 1. KEPALA DESA -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">S</div>
+                <div class="nama">Drs. SUHARTO, M.M.</div>
+                <span class="jabatan">Kepala Desa</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 01/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> kades@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Memimpin penyelenggaraan pemerintahan desa</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 2. SEKRETARIS DESA -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">M</div>
+                <div class="nama">MAHMUDI, S.Pd</div>
+                <span class="jabatan">Sekretaris Desa</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 02/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> sekdes@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Menyelenggarakan administrasi pemerintahan desa</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 3. KASI PEMERINTAHAN -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">H</div>
+                <div class="nama">HADI SUYITNO</div>
+                <span class="jabatan">Kasi Pemerintahan</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 03/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> pemerintahan@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengkoordinasikan urusan pemerintahan dan pembangunan</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 4. KASI KESEJAHTERAAN -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">E</div>
+                <div class="nama">EKO DWI PRASETYO, S.Pd</div>
+                <span class="jabatan">Kasi Kesejahteraan</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 04/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> kesejahteraan@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengelola program kesejahteraan dan pemberdayaan</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 5. KASI PELAYANAN -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">N</div>
+                <div class="nama">NOVIANTI DIPURA S.Gz.</div>
+                <span class="jabatan">Kasi Pelayanan</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 05/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> pelayanan@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Melaksanakan pelayanan administrasi dan pengaduan</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 6. KAUR TU & UMUM -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">S</div>
+                <div class="nama">STEPHANY KARINA, S.STP</div>
+                <span class="jabatan">Kaur TU & Umum</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 06/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> tu@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengelola administrasi tata usaha dan urusan umum</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 7. KAUR KEUANGAN -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8779" data-lng="112.5247">
+                <div class="avatar">A</div>
+                <div class="nama">ANDRIY SASMITO, S.E.</div>
+                <span class="jabatan">Kaur Keuangan</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Jl. Bukit Berbunga No. 01, RT 07/RW 01, Dusun Tinjumoyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> (0341) 123456</div>
+                <div class="info"><i class="fas fa-envelope"></i> keuangan@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengelola keuangan desa, menyusun RAPBDes</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8779,112.5247" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 8. KADUS TINJUMOYO -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8785" data-lng="112.5250">
+                <div class="avatar">S</div>
+                <div class="nama">SUGIANTO</div>
+                <span class="jabatan">Kadus Tinjumoyo</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8785,112.5250" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Dusun Tinjumoyo, RT 08/RW 02, Desa Sidomulyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> 0812-3456-7890</div>
+                <div class="info"><i class="fas fa-envelope"></i> dusun.tinjumoyo@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengkoordinasikan pemerintahan di Dusun Tinjumoyo</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8785,112.5250" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 9. KADUS TONGGOLARI -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8780" data-lng="112.5240">
+                <div class="avatar">D</div>
+                <div class="nama">DWI PRASETYO</div>
+                <span class="jabatan">Kadus Tonggolari</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8780,112.5240" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Dusun Tonggolari, RT 01/RW 03, Desa Sidomulyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> 0813-4567-8901</div>
+                <div class="info"><i class="fas fa-envelope"></i> dusun.tonggolari@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengkoordinasikan pemerintahan di Dusun Tonggolari</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8780,112.5240" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- ============================================ -->
+            <!-- 10. KADUS SUKOREMBUG -->
+            <!-- ============================================ -->
+            <div class="perangkat-card" data-lat="-7.8770" data-lng="112.5245">
+                <div class="avatar">U</div>
+                <div class="nama">USMAN IMRON</div>
+                <span class="jabatan">Kadus Sukorembug</span>
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/search/?api=1&query=-7.8770,112.5245" target="_blank" class="alamat-link" title="Lihat lokasi di Google Maps">
+                        Dusun Sukorembug, RT 02/RW 04, Desa Sidomulyo
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="info"><i class="fas fa-phone"></i> 0814-5678-9012</div>
+                <div class="info"><i class="fas fa-envelope"></i> dusun.sukorembug@desasidomulyo.id</div>
+                <div class="divider"></div>
+                <div class="tugas"><strong>Tugas:</strong> Mengkoordinasikan pemerintahan di Dusun Sukorembug</div>
+                <a href="https://www.google.com/maps/search/?api=1&query=-7.8770,112.5245" target="_blank" class="maps-btn">
+                    <i class="fas fa-map-marked-alt"></i> Lihat Lokasi di Google Maps
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== DAFTAR RW PER DUSUN ===== -->
+    <div class="container" id="rw-section">
+        <div class="section-title">
+            <h2><i class="fas fa-people-arrows"></i> Daftar RW per Dusun</h2>
+            <p>Berikut adalah rincian RW yang ada di setiap dusun Desa Sidomulyo</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="rw-grid" id="rwGrid">
+            <!-- Data akan diisi oleh JavaScript -->
+        </div>
+    </div>
+
+    <!-- ===== MAP SECTION ===== -->
+    <div class="container" id="map-section">
+        <div class="map-section">
+            <div class="map-header">
+                <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 10px;">
+                    <div>
+                        <h3><i class="fas fa-map-pin"></i> Peta Lokasi Perangkat Desa</h3>
+                        <span class="address">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Klik marker untuk melihat detail perangkat
+                        </span>
+                    </div>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <span style="background: #2563eb; color: white; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600;">
+                            <i class="fas fa-building"></i> Kantor
+                        </span>
+                        <span style="background: #059669; color: white; padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600;">
+                            <i class="fas fa-tree"></i> Dusun
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="links">
+            <a href="#perangkat">Perangkat Desa</a>
+            <a href="#rw-section">RW</a>
+            <a href="#map-section">Peta Lokasi</a>
+            <a href="#">Sidomulyo</a>
+        </div>
+        <div class="copy">© 2026 Desa Sidomulyo · All rights reserved</div>
+    </footer>
+
+    <!-- ===== LEAFETL JS ===== -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- ===== JAVASCRIPT EXTERNAL ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
